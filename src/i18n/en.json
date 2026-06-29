@@ -1,0 +1,199 @@
+{
+  "app": {
+    "name": "Vakitli"
+  },
+  "tabs": {
+    "home": "Home",
+    "times": "Prayer Times",
+    "qibla": "Qibla",
+    "tasbih": "Tasbih",
+    "more": "More"
+  },
+  "prayers": {
+    "fajr": "Fajr",
+    "sunrise": "Sunrise",
+    "dhuhr": "Dhuhr",
+    "asr": "Asr",
+    "maghrib": "Maghrib",
+    "isha": "Isha",
+    "witr": "Witr",
+    "sunnah": "Sunnah",
+    "fard": "Fard"
+  },
+  "home": {
+    "nextPrayer": "Next Prayer",
+    "remaining": "remaining",
+    "todayTracking": "Today's Prayer Tracking",
+    "dailyHadith": "Daily Hadith",
+    "dailyAyah": "Daily Verse",
+    "dailyDua": "Daily Dua"
+  },
+  "qibla": {
+    "title": "Qibla Direction",
+    "calibrate": "Please move your device in a figure-8 to calibrate",
+    "distance": "Distance to Mecca",
+    "accuracy": {
+      "high": "High Accuracy",
+      "medium": "Medium Accuracy",
+      "low": "Low Accuracy — Calibration Required"
+    }
+  },
+  "tracking": {
+    "title": "Prayer Tracking",
+    "prayed": "Prayed",
+    "missed": "Missed",
+    "kaza": "Makeup",
+    "kazaTitle": "Makeup Prayer Tracking",
+    "kazaRemaining": "remaining makeup",
+    "kazaPaid": "paid"
+  },
+  "tasbih": {
+    "title": "Tasbih",
+    "counter": "Counter",
+    "target": "Target",
+    "reset": "Reset",
+    "save": "Save",
+    "custom": "Custom Tasbih",
+    "stats": "Statistics"
+  },
+  "women": {
+    "title": "Women's Section",
+    "period": "Period Tracking",
+    "start": "Start",
+    "end": "End",
+    "type": {
+      "hayz": "Hayz",
+      "nifas": "Nifas",
+      "istihadha": "Istihadha"
+    },
+    "exempt": "Exempt",
+    "obligatory": "Obligatory"
+  },
+  "radio": {
+    "title": "Quran Radio",
+    "live": "Live Stream",
+    "surah": "Listen by Surah",
+    "download": "Download",
+    "downloaded": "Downloaded",
+    "reciter": "Reciter"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "notifications": "Notifications",
+    "madhab": "Madhab",
+    "location": "Location",
+    "account": "Account",
+    "about": "About",
+    "logout": "Sign Out",
+    "deleteAccount": "Delete Account"
+  },
+  "madhabs": {
+    "hanafi": "Hanafi",
+    "shafi": "Shafi'i",
+    "maliki": "Maliki",
+    "hanbali": "Hanbali"
+  },
+  "notifications": {
+    "atPrayerTime": "At prayer time",
+    "before": "{{minutes}} minutes before",
+    "persistent": "Persistent countdown notification",
+    "azanSound": "Azan sound",
+    "azanStyles": {
+      "turkey": "Turkey",
+      "egypt": "Egypt",
+      "saudi": "Saudi Arabia"
+    }
+  },
+  "themes": {
+    "mode": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "palette": {
+      "green": "Green",
+      "gold": "Gold",
+      "navy": "Navy",
+      "purple": "Purple"
+    },
+    "fontSize": {
+      "sm": "Small",
+      "md": "Normal",
+      "lg": "Large",
+      "xl": "Extra Large"
+    },
+    "background": "Background Image"
+  },
+  "imsakiye": {
+    "title": "Imsakiye",
+    "month": "Monthly Times"
+  },
+  "content": {
+    "hadith": "Hadith",
+    "ayah": "Verse",
+    "dua": "Dua",
+    "favorite": "Add to Favorites",
+    "share": "Share",
+    "source": "Source"
+  },
+  "sunnah": {
+    "title": "Sunnah Lessons",
+    "read": "Read",
+    "search": "Search"
+  },
+  "auth": {
+    "signInWithGoogle": "Sign in with Google",
+    "signInWithApple": "Sign in with Apple",
+    "welcome": "Welcome to Vakitli",
+    "subtitle": "Organize your prayer life"
+  },
+  "onboarding": {
+    "step1": {
+      "title": "Select Language",
+      "subtitle": "Which language do you prefer?"
+    },
+    "step2": {
+      "title": "Your Location",
+      "subtitle": "Location is required for prayer times",
+      "useGps": "Use GPS",
+      "selectCity": "Select City"
+    },
+    "step3": {
+      "title": "Select Madhab",
+      "subtitle": "Determines how prayer times are calculated"
+    },
+    "step4": {
+      "title": "Choose Theme",
+      "subtitle": "Personalize your app experience"
+    },
+    "step5": {
+      "title": "Notifications",
+      "subtitle": "Don't miss your prayer times",
+      "allow": "Allow",
+      "skip": "Not Now"
+    }
+  },
+  "errors": {
+    "prayerTimesLoad": "Could not load prayer times",
+    "radioPlayback": "Could not start stream",
+    "radioControl": "Playback control error"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "close": "Close",
+    "next": "Next",
+    "back": "Back",
+    "done": "Done",
+    "search": "Search",
+    "noData": "No data found",
+    "offline": "Offline"
+  }
+}

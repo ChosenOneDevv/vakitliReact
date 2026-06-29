@@ -1,0 +1,82 @@
+[
+  {
+    "id": "subhanallah",
+    "nameTr": "Sübhanallah",
+    "arabicText": "سُبْحَانَ اللّٰهِ",
+    "transliteration": "Sübhânellah",
+    "meaningTr": "Allah her türlü eksiklikten münezzehtir",
+    "meaningEn": "Glory be to Allah",
+    "targetCount": 33,
+    "isPreset": true
+  },
+  {
+    "id": "elhamdulillah",
+    "nameTr": "Elhamdülillah",
+    "arabicText": "اَلْحَمْدُ لِلّٰهِ",
+    "transliteration": "El-hamdü lillâh",
+    "meaningTr": "Hamd Allah'a mahsustur",
+    "meaningEn": "All praise is due to Allah",
+    "targetCount": 33,
+    "isPreset": true
+  },
+  {
+    "id": "allahuakbar",
+    "nameTr": "Allahuekber",
+    "arabicText": "اَللّٰهُ أَكْبَرُ",
+    "transliteration": "Allâhü ekber",
+    "meaningTr": "Allah en büyüktür",
+    "meaningEn": "Allah is the Greatest",
+    "targetCount": 34,
+    "isPreset": true
+  },
+  {
+    "id": "la-ilahe",
+    "nameTr": "La İlahe İllallah",
+    "arabicText": "لَا إِلٰهَ إِلَّا اللّٰهُ",
+    "transliteration": "Lâ ilâhe illallâh",
+    "meaningTr": "Allah'tan başka ilah yoktur",
+    "meaningEn": "There is no god but Allah",
+    "targetCount": 100,
+    "isPreset": true
+  },
+  {
+    "id": "estağfurullah",
+    "nameTr": "Estağfurullah",
+    "arabicText": "أَسْتَغْفِرُ اللّٰهَ",
+    "transliteration": "Estağfirullâh",
+    "meaningTr": "Allah'tan bağışlanma dilerim",
+    "meaningEn": "I seek forgiveness from Allah",
+    "targetCount": 100,
+    "isPreset": true
+  },
+  {
+    "id": "salavat",
+    "nameTr": "Salavat",
+    "arabicText": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ",
+    "transliteration": "Allâhümme salli alâ seyyidinâ Muhammed",
+    "meaningTr": "Efendimiz Muhammed'e salat et",
+    "meaningEn": "O Allah, send blessings upon our master Muhammad",
+    "targetCount": 100,
+    "isPreset": true
+  },
+  {
+    "id": "havkale",
+    "nameTr": "Havkale",
+    "arabicText": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ",
+    "transliteration": "Lâ havle velâ kuvvete illâ billâh",
+    "meaningTr": "Güç ve kuvvet yalnız Allah'ındır",
+    "meaningEn": "There is no power except with Allah",
+    "targetCount": 33,
+    "isPreset": true
+  },
+  {
+    "id": "besmele",
+    "nameTr": "Besmele",
+    "arabicText": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ",
+    "transliteration": "Bismillâhirrahmânirrahîm",
+    "meaningTr": "Rahman ve Rahim olan Allah'ın adıyla",
+    "meaningEn": "In the name of Allah, the Most Gracious, the Most Merciful",
+    "targetCount": 786,
+    "isPreset": true
+  }
+]

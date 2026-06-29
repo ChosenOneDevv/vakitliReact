@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "Vakitli",
+    "slug": "vakitli",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0f0d"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.turen.vakitli",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Namaz vakitlerini ve kıble yönünü doğru hesaplamak için konumunuza ihtiyaç vardır.",
+        "NSLocationAlwaysUsageDescription": "Namaz vakitlerini ve kıble yönünü doğru hesaplamak için konumunuza ihtiyaç vardır.",
+        "UIBackgroundModes": ["audio", "processing"],
+        "BGTaskSchedulerPermittedIdentifiers": ["$(PRODUCT_BUNDLE_IDENTIFIER)"],
+        "NSAppTransportSecurity": {
+          "NSExceptionDomains": {
+            "Qurango.net": {
+              "NSExceptionAllowsInsecureHTTPLoads": true,
+              "NSIncludesSubdomains": true
+            },
+            "ikim.gov.my": {
+              "NSExceptionAllowsInsecureHTTPLoads": true,
+              "NSIncludesSubdomains": true
+            }
+          }
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#0a0f0d"
+      },
+      "package": "com.turen.vakitli",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "POST_NOTIFICATIONS",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "WAKE_LOCK"
+      ],
+      "googleServicesFile": "./android/app/google-services.json"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Namaz vakitlerini ve kıble yönünü doğru hesaplamak için konumunuza ihtiyaç vardır."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/notification-icon.png",
+          "color": "#16a34a",
+          "sounds": [
+            "./assets/sounds/azan_turkey.wav",
+            "./assets/sounds/azan_egypt.wav",
+            "./assets/sounds/azan_saudi.wav"
+          ]
+        }
+      ]
+    ]
+  }
+}

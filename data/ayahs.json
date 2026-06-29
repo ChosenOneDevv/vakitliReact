@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "surahAr": "الفاتحة",
+    "surahTr": "Fatiha",
+    "surahEn": "Al-Fatiha",
+    "verse": "1:1",
+    "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+    "tr": "Rahman ve Rahim olan Allah'ın adıyla.",
+    "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful."
+  },
+  {
+    "id": 2,
+    "surahAr": "البقرة",
+    "surahTr": "Bakara",
+    "surahEn": "Al-Baqara",
+    "verse": "2:255",
+    "ar": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+    "tr": "Allah, kendisinden başka hiçbir ilâh olmayandır. Diri ve her şeyi ayakta tutandır. O'nu ne bir uyuklama ne de uyku tutabilir.",
+    "en": "Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence. Neither drowsiness overtakes Him nor sleep."
+  },
+  {
+    "id": 3,
+    "surahAr": "البقرة",
+    "surahTr": "Bakara",
+    "surahEn": "Al-Baqara",
+    "verse": "2:286",
+    "ar": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+    "tr": "Allah, hiç kimseye taşıyabileceğinden daha ağır bir yük yüklemez.",
+    "en": "Allah does not burden a soul beyond that which it can bear."
+  },
+  {
+    "id": 4,
+    "surahAr": "البقرة",
+    "surahTr": "Bakara",
+    "surahEn": "Al-Baqara",
+    "verse": "2:152",
+    "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ",
+    "tr": "Siz beni zikredin, ben de sizi zikredeyim. Bana şükredin, nankörlük etmeyin.",
+    "en": "So remember Me; I will remember you. And be grateful to Me and do not deny Me."
+  },
+  {
+    "id": 5,
+    "surahAr": "آل عمران",
+    "surahTr": "Âl-i İmrân",
+    "surahEn": "Al-Imran",
+    "verse": "3:173",
+    "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+    "tr": "Allah bize yeter; O ne güzel vekildir.",
+    "en": "Allah is sufficient for us, and He is the best Disposer of affairs."
+  },
+  {
+    "id": 6,
+    "surahAr": "النساء",
+    "surahTr": "Nisâ",
+    "surahEn": "An-Nisa",
+    "verse": "4:36",
+    "ar": "وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا ۖ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+    "tr": "Allah'a ibadet edin ve O'na hiçbir şeyi ortak koşmayın. Anne babaya iyilik edin.",
+    "en": "Worship Allah and associate nothing with Him, and to parents do good."
+  },
+  {
+    "id": 7,
+    "surahAr": "الأنعام",
+    "surahTr": "En'âm",
+    "surahEn": "Al-An'am",
+    "verse": "6:162",
+    "ar": "قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ",
+    "tr": "De ki: Şüphesiz benim namazım, kurbanım, hayatım ve ölümüm, âlemlerin Rabbi Allah içindir.",
+    "en": "Say: Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds."
+  },
+  {
+    "id": 8,
+    "surahAr": "يونس",
+    "surahTr": "Yûnus",
+    "surahEn": "Yunus",
+    "verse": "10:62",
+    "ar": "أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+    "tr": "Biliniz ki Allah'ın velî kulları için hiçbir korku yoktur; onlar üzülmeyecekler de.",
+    "en": "Unquestionably, the allies of Allah — there will be no fear concerning them, nor will they grieve."
+  },
+  {
+    "id": 9,
+    "surahAr": "إبراهيم",
+    "surahTr": "İbrâhim",
+    "surahEn": "Ibrahim",
+    "verse": "14:7",
+    "ar": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ",
+    "tr": "Eğer şükrederseniz andolsun ki nimetimi artırırım. Eğer nankörlük ederseniz, azabım gerçekten şiddetlidir.",
+    "en": "If you are grateful, I will surely increase you in favor; but if you deny, indeed My punishment is severe."
+  },
+  {
+    "id": 10,
+    "surahAr": "الكهف",
+    "surahTr": "Kehf",
+    "surahEn": "Al-Kahf",
+    "verse": "18:10",
+    "ar": "رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+    "tr": "Rabbimiz! Bize katından rahmet ver ve içinde bulunduğumuz şu durumdan bizi doğruya ve kurtuluşa kavuştur.",
+    "en": "Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance."
+  },
+  {
+    "id": 11,
+    "surahAr": "طه",
+    "surahTr": "Tâhâ",
+    "surahEn": "Ta-Ha",
+    "verse": "20:14",
+    "ar": "إِنَّنِي أَنَا اللَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدْنِي وَأَقِمِ الصَّلَاةَ لِذِكْرِي",
+    "tr": "Şüphesiz ben, yalnızca ben Allah'ım. Benden başka hiçbir ilâh yoktur. Bana ibadet et; beni anmak için namaz kıl.",
+    "en": "Indeed, I am Allah. There is no deity except Me, so worship Me and establish prayer for My remembrance."
+  },
+  {
+    "id": 12,
+    "surahAr": "الأنبياء",
+    "surahTr": "Enbiyâ",
+    "surahEn": "Al-Anbiya",
+    "verse": "21:87",
+    "ar": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+    "tr": "Senden başka hiçbir ilâh yoktur. Seni tenzih ederim. Gerçekten ben zalimlerden oldum.",
+    "en": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers."
+  },
+  {
+    "id": 13,
+    "surahAr": "النور",
+    "surahTr": "Nûr",
+    "surahEn": "An-Nur",
+    "verse": "24:35",
+    "ar": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ",
+    "tr": "Allah, göklerin ve yerin nurudur.",
+    "en": "Allah is the Light of the heavens and the earth."
+  },
+  {
+    "id": 14,
+    "surahAr": "الفرقان",
+    "surahTr": "Furkân",
+    "surahEn": "Al-Furqan",
+    "verse": "25:63",
+    "ar": "وَعِبَادُ الرَّحْمَٰنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا",
+    "tr": "Rahman'ın kulları yeryüzünde mütevazı bir şekilde yürürler.",
+    "en": "The servants of the Most Merciful are those who walk upon the earth humbly."
+  },
+  {
+    "id": 15,
+    "surahAr": "الزمر",
+    "surahTr": "Zümer",
+    "surahEn": "Az-Zumar",
+    "verse": "39:53",
+    "ar": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا",
+    "tr": "De ki: Ey kendi nefisleri aleyhine haddi aşan kullarım! Allah'ın rahmetinden umut kesmeyin. Şüphesiz Allah bütün günahları bağışlar.",
+    "en": "Say: O My servants who have transgressed against themselves — do not despair of the mercy of Allah. Indeed, Allah forgives all sins."
+  },
+  {
+    "id": 16,
+    "surahAr": "الشرح",
+    "surahTr": "İnşirâh",
+    "surahEn": "Ash-Sharh",
+    "verse": "94:5-6",
+    "ar": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+    "tr": "Şüphesiz güçlükle birlikte bir kolaylık vardır. Gerçekten güçlükle birlikte bir kolaylık vardır.",
+    "en": "For indeed, with hardship will be ease. Indeed, with hardship will be ease."
+  },
+  {
+    "id": 17,
+    "surahAr": "القدر",
+    "surahTr": "Kadr",
+    "surahEn": "Al-Qadr",
+    "verse": "97:1",
+    "ar": "إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ",
+    "tr": "Şüphesiz biz Kur'an'ı Kadir gecesinde indirdik.",
+    "en": "Indeed, We sent it down during the Night of Decree."
+  },
+  {
+    "id": 18,
+    "surahAr": "الإخلاص",
+    "surahTr": "İhlâs",
+    "surahEn": "Al-Ikhlas",
+    "verse": "112:1-4",
+    "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+    "tr": "De ki: O Allah birdir. Allah sameddir. O, doğurmamış ve doğurulmamıştır. Hiçbir şey O'na denk değildir.",
+    "en": "Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born. Nor is there to Him any equivalent."
+  },
+  {
+    "id": 19,
+    "surahAr": "الفلق",
+    "surahTr": "Felak",
+    "surahEn": "Al-Falaq",
+    "verse": "113:1",
+    "ar": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
+    "tr": "De ki: Sabahın Rabbine sığınırım.",
+    "en": "Say: I seek refuge in the Lord of daybreak."
+  },
+  {
+    "id": 20,
+    "surahAr": "الناس",
+    "surahTr": "Nâs",
+    "surahEn": "An-Nas",
+    "verse": "114:1-3",
+    "ar": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ",
+    "tr": "De ki: İnsanların Rabbine, insanların Melikine, insanların ilâhına sığınırım.",
+    "en": "Say: I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind."
+  }
+]

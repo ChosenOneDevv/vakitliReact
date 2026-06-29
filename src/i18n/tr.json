@@ -1,0 +1,199 @@
+{
+  "app": {
+    "name": "Vakitli"
+  },
+  "tabs": {
+    "home": "Ana Sayfa",
+    "times": "Vakitler",
+    "qibla": "Kıble",
+    "tasbih": "Tesbihat",
+    "more": "Daha Fazla"
+  },
+  "prayers": {
+    "fajr": "İmsak",
+    "sunrise": "Güneş",
+    "dhuhr": "Öğle",
+    "asr": "İkindi",
+    "maghrib": "Akşam",
+    "isha": "Yatsı",
+    "witr": "Vitir",
+    "sunnah": "Sünnet",
+    "fard": "Farz"
+  },
+  "home": {
+    "nextPrayer": "Sonraki Namaz",
+    "remaining": "kaldı",
+    "todayTracking": "Bugünkü Namaz Takibi",
+    "dailyHadith": "Günün Hadisi",
+    "dailyAyah": "Günün Ayeti",
+    "dailyDua": "Günün Duası"
+  },
+  "qibla": {
+    "title": "Kıble Yönü",
+    "calibrate": "Lütfen cihazınızı 8 şeklinde hareket ettirerek kalibre edin",
+    "distance": "Mekke'ye mesafe",
+    "accuracy": {
+      "high": "Yüksek Doğruluk",
+      "medium": "Orta Doğruluk",
+      "low": "Düşük Doğruluk — Kalibrasyon Gerekli"
+    }
+  },
+  "tracking": {
+    "title": "Namaz Takibi",
+    "prayed": "Kılındı",
+    "missed": "Kılınmadı",
+    "kaza": "Kaza",
+    "kazaTitle": "Kaza Namazı Takibi",
+    "kazaRemaining": "kalan kaza",
+    "kazaPaid": "ödendi"
+  },
+  "tasbih": {
+    "title": "Tesbihat",
+    "counter": "Sayaç",
+    "target": "Hedef",
+    "reset": "Sıfırla",
+    "save": "Kaydet",
+    "custom": "Özel Tesbihat",
+    "stats": "İstatistikler"
+  },
+  "women": {
+    "title": "Kadın Bölümü",
+    "period": "Hayız Takibi",
+    "start": "Başlangıç",
+    "end": "Bitiş",
+    "type": {
+      "hayz": "Hayız",
+      "nifas": "Nifas",
+      "istihadha": "İstihaza"
+    },
+    "exempt": "Muaf",
+    "obligatory": "Farz"
+  },
+  "radio": {
+    "title": "Kuran Radyosu",
+    "live": "Canlı Yayın",
+    "surah": "Sure Dinle",
+    "download": "İndir",
+    "downloaded": "İndirildi",
+    "reciter": "Hafız"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "language": "Dil",
+    "theme": "Tema",
+    "notifications": "Bildirimler",
+    "madhab": "Mezhep",
+    "location": "Konum",
+    "account": "Hesap",
+    "about": "Hakkında",
+    "logout": "Çıkış Yap",
+    "deleteAccount": "Hesabı Sil"
+  },
+  "madhabs": {
+    "hanafi": "Hanefi",
+    "shafi": "Şafii",
+    "maliki": "Maliki",
+    "hanbali": "Hanbeli"
+  },
+  "notifications": {
+    "atPrayerTime": "Namaz vaktinde",
+    "before": "{{minutes}} dakika önce",
+    "persistent": "Sürekli geri sayım bildirimi",
+    "azanSound": "Ezan sesi",
+    "azanStyles": {
+      "turkey": "Türkiye",
+      "egypt": "Mısır",
+      "saudi": "Suudi Arabistan"
+    }
+  },
+  "themes": {
+    "mode": {
+      "light": "Aydınlık",
+      "dark": "Karanlık",
+      "system": "Sistem"
+    },
+    "palette": {
+      "green": "Yeşil",
+      "gold": "Altın",
+      "navy": "Lacivert",
+      "purple": "Mor"
+    },
+    "fontSize": {
+      "sm": "Küçük",
+      "md": "Normal",
+      "lg": "Büyük",
+      "xl": "Çok Büyük"
+    },
+    "background": "Arkaplan Görseli"
+  },
+  "imsakiye": {
+    "title": "İmsakiye",
+    "month": "Aylık Vakitler"
+  },
+  "content": {
+    "hadith": "Hadis",
+    "ayah": "Ayet",
+    "dua": "Dua",
+    "favorite": "Favorilere Ekle",
+    "share": "Paylaş",
+    "source": "Kaynak"
+  },
+  "sunnah": {
+    "title": "Sünnet Dersleri",
+    "read": "Okundu",
+    "search": "Ara"
+  },
+  "auth": {
+    "signInWithGoogle": "Google ile Giriş",
+    "signInWithApple": "Apple ile Giriş",
+    "welcome": "Vakitli'ye Hoşgeldiniz",
+    "subtitle": "Namaz hayatınızı organize edin"
+  },
+  "onboarding": {
+    "step1": {
+      "title": "Dil Seçin",
+      "subtitle": "Uygulamayı hangi dilde kullanmak istersiniz?"
+    },
+    "step2": {
+      "title": "Konumunuz",
+      "subtitle": "Namaz vakitleri için konum gereklidir",
+      "useGps": "GPS Kullan",
+      "selectCity": "Şehir Seç"
+    },
+    "step3": {
+      "title": "Mezhep Seçin",
+      "subtitle": "Namaz vakitlerinin hesaplanma yöntemi"
+    },
+    "step4": {
+      "title": "Tema Seçin",
+      "subtitle": "Uygulama görünümünüzü kişiselleştirin"
+    },
+    "step5": {
+      "title": "Bildirimler",
+      "subtitle": "Namaz vakitlerini kaçırmayın",
+      "allow": "İzin Ver",
+      "skip": "Şimdi Değil"
+    }
+  },
+  "errors": {
+    "prayerTimesLoad": "Vakitler yüklenemedi",
+    "radioPlayback": "Yayın başlatılamadı",
+    "radioControl": "Kontrol hatası"
+  },
+  "common": {
+    "loading": "Yükleniyor...",
+    "error": "Hata oluştu",
+    "retry": "Tekrar Dene",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "confirm": "Onayla",
+    "delete": "Sil",
+    "close": "Kapat",
+    "next": "İleri",
+    "back": "Geri",
+    "done": "Tamam",
+    "search": "Ara",
+    "noData": "Veri bulunamadı",
+    "offline": "Çevrimdışı"
+  }
+}
