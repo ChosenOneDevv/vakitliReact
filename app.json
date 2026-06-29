@@ -17,8 +17,13 @@
       "infoPlist": {
         "NSLocationWhenInUseUsageDescription": "Namaz vakitlerini ve kıble yönünü doğru hesaplamak için konumunuza ihtiyaç vardır.",
         "NSLocationAlwaysUsageDescription": "Namaz vakitlerini ve kıble yönünü doğru hesaplamak için konumunuza ihtiyaç vardır.",
-        "UIBackgroundModes": ["audio", "processing"],
-        "BGTaskSchedulerPermittedIdentifiers": ["$(PRODUCT_BUNDLE_IDENTIFIER)"],
+        "UIBackgroundModes": [
+          "audio",
+          "processing"
+        ],
+        "BGTaskSchedulerPermittedIdentifiers": [
+          "$(PRODUCT_BUNDLE_IDENTIFIER)"
+        ],
         "NSAppTransportSecurity": {
           "NSExceptionDomains": {
             "Qurango.net": {
@@ -69,7 +74,8 @@
             "./assets/sounds/azan_saudi.wav"
           ]
         }
-      ]
+      ],
+      "expo-secure-store"
     ]
   }
 }
